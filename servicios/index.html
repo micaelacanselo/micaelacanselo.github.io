@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Seguridad: solo corre código del propio sitio; el formulario envía a Web3Forms -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.web3forms.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <title>Servicios y precios · solmi studio</title>
@@ -51,6 +51,7 @@
   }
   </script>
   <script src="../js/servicios.js" type="module"></script>
+  <script src="../js/analytics.js"></script>
 </head>
 <body class="pagina-servicios">
   <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
@@ -125,7 +126,7 @@
               <li>2 rondas de cambios</li>
             </ul>
             <div class="servicio__pie">
-              <p class="servicio__precio"><span>desde</span> $300.000</p>
+              <p class="servicio__precio"><span>desde</span> $220.000</p>
               <p class="servicio__plazo"><svg class="icono" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.5 1.5"/></svg>2 a 3 semanas</p>
               <a class="boton boton--principal" href="https://wa.me/5491124672964?text=Hola%20Mica%2C%20quiero%20consultar%20por%20la%20identidad%20de%20marca%20para%20mi%20negocio" target="_blank" rel="noopener">Pedir presupuesto<span class="visualmente-oculto"> para la identidad de marca (se abre WhatsApp)</span></a>
             </div>
@@ -150,7 +151,7 @@
               <li>Hasta 5 páginas y 1 ronda de cambios</li>
             </ul>
             <div class="servicio__pie">
-              <p class="servicio__precio"><span>desde</span> $120.000</p>
+              <p class="servicio__precio"><span>desde</span> $90.000</p>
               <p class="servicio__plazo"><svg class="icono" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.5 1.5"/></svg>2 semanas</p>
               <a class="boton boton--principal" href="https://wa.me/5491124672964?text=Hola%20Mica%2C%20quiero%20pedir%20un%20presupuesto%20para%20el%20redise%C3%B1o%20de%20mi%20web" target="_blank" rel="noopener">Pedir presupuesto<span class="visualmente-oculto"> para un rediseño (se abre WhatsApp)</span></a>
             </div>
@@ -158,6 +159,7 @@
 
           <li class="servicio" data-aparecer>
             <div class="servicio__cabeza">
+              <p class="servicio__etiqueta">Ideal para empezar</p>
               <h3>Landing</h3>
               <p class="servicio__como">WordPress o código a medida</p>
             </div>
@@ -175,7 +177,7 @@
               <li>La publico en tu hosting. 2 rondas de cambios</li>
             </ul>
             <div class="servicio__pie">
-              <p class="servicio__precio"><span>desde</span> $200.000</p>
+              <p class="servicio__precio"><span>desde</span> $150.000</p>
               <p class="servicio__plazo"><svg class="icono" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.5 1.5"/></svg>2 a 3 semanas</p>
               <a class="boton boton--principal" href="https://wa.me/5491124672964?text=Hola%20Mica%2C%20quiero%20pedir%20un%20presupuesto%20para%20una%20landing" target="_blank" rel="noopener">Pedir presupuesto<span class="visualmente-oculto"> para una landing (se abre WhatsApp)</span></a>
             </div>
@@ -196,10 +198,10 @@
               <li>Hasta 5 páginas: Inicio, Nosotros, Servicios, Trabajos, Contacto</li>
               <li>Mapa de Google y SEO básico en cada página</li>
               <li>En WordPress, un panel para que cambies textos y fotos</li>
-              <li>Cada página adicional: $30.000</li>
+              <li>Cada página adicional: $20.000</li>
             </ul>
             <div class="servicio__pie">
-              <p class="servicio__precio"><span>desde</span> $340.000</p>
+              <p class="servicio__precio"><span>desde</span> $250.000</p>
               <p class="servicio__plazo"><svg class="icono" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.5 1.5"/></svg>3 a 4 semanas</p>
               <a class="boton boton--principal" href="https://wa.me/5491124672964?text=Hola%20Mica%2C%20quiero%20pedir%20un%20presupuesto%20para%20una%20web%20institucional" target="_blank" rel="noopener">Pedir presupuesto<span class="visualmente-oculto"> para una web institucional (se abre WhatsApp)</span></a>
             </div>
@@ -224,9 +226,9 @@
               <li>Te explico cómo cargar productos y ver pedidos. 2 rondas de cambios</li>
             </ul>
             <div class="servicio__pie">
-              <p class="servicio__precio"><span>desde</span> $380.000</p>
+              <p class="servicio__precio"><span>desde</span> $280.000</p>
               <p class="servicio__plazo"><svg class="icono" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.5 1.5"/></svg>4 a 6 semanas</p>
-              <p class="servicio__nota">En Tiendanube. En WooCommerce, desde $550.000</p>
+              <p class="servicio__nota">En Tiendanube. En WooCommerce, desde $400.000</p>
               <a class="boton boton--principal" href="https://wa.me/5491124672964?text=Hola%20Mica%2C%20quiero%20pedir%20un%20presupuesto%20para%20una%20tienda%20online" target="_blank" rel="noopener">Pedir presupuesto<span class="visualmente-oculto"> para una tienda online (se abre WhatsApp)</span></a>
             </div>
           </li>
@@ -244,7 +246,7 @@
                 <figcaption>Ejemplo: <a href="https://micaelacanselo.github.io/norden-arquitectura/" target="_blank" rel="noopener">NÓRDEN Arquitectura<span class="visualmente-oculto"> (se abre el sitio en otra pestaña)</span></a> · proyecto conceptual</figcaption>
               </figure>
               <div class="servicio__pie">
-                <p class="servicio__precio"><span>desde</span> $700.000</p>
+                <p class="servicio__precio"><span>desde</span> $500.000</p>
                 <p class="servicio__plazo"><svg class="icono" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.5 1.5"/></svg>3 a 4 semanas</p>
                 <a class="boton boton--principal" href="https://wa.me/5491124672964?text=Hola%20Mica%2C%20quiero%20pedir%20un%20presupuesto%20para%20una%20web%20cinematogr%C3%A1fica" target="_blank" rel="noopener">Pedir presupuesto<span class="visualmente-oculto"> para una web cinematográfica (se abre WhatsApp)</span></a>
               </div>
@@ -263,6 +265,64 @@
         </ul>
       </div>
     </section>
+
+    <!-- Lo que no se ve: OCULTA hasta aprender Píxel, mail con dominio y Search Console. Para mostrarla, sacar este comentario.
+    <section class="seccion tema-oscuro capas" id="incluye" aria-labelledby="capas-titulo">
+      <div class="contenedor">
+        <div class="seccion__cabecera" data-aparecer>
+          <h2 id="capas-titulo"><span class="titulo-marca" data-titulo-marca>lo que <span class="fuerte">no se ve</span></span><span class="punto" aria-hidden="true"></span></h2>
+          <p class="seccion__bajada">Una web no es solo cómo se ve. Esto viene en la landing, la web institucional, la tienda y la web cinematográfica, sin costo extra. En el rediseño reviso cada punto y configuro lo que falte.</p>
+        </div>
+
+        <div class="capas__grilla">
+          <div class="capa" data-aparecer>
+            <p class="capa__numero" aria-hidden="true">01</p>
+            <h3>Que sea tuya y esté segura</h3>
+            <ul role="list">
+              <li><strong>Dominio y hosting a tu nombre.</strong> Te ayudo a contratarlos y te dejo todos los accesos. Si un día querés cambiar de diseñadora, la web es tuya.</li>
+              <li><strong>Candado de seguridad (SSL).</strong> La web abre con https y el navegador no la marca como “no segura”.</li>
+              <li><strong>Formularios protegidos contra spam.</strong> Te llegan consultas de personas, no de robots.</li>
+              <li><strong>Copia de seguridad completa</strong> el día que te la entrego.</li>
+              <li><strong>Política de privacidad</strong>, porque el formulario guarda datos de tus clientes.</li>
+            </ul>
+          </div>
+
+          <div class="capa" data-aparecer>
+            <p class="capa__numero" aria-hidden="true">02</p>
+            <h3>Que Google te encuentre</h3>
+            <ul role="list">
+              <li><strong>Google Search Console.</strong> Le aviso a Google que tu web existe y puedo ver con qué palabras te buscan.</li>
+              <li><strong>SEO técnico.</strong> Título y descripción en cada página, mapa del sitio y textos alternativos en las imágenes.</li>
+              <li><strong>Vista previa al compartir.</strong> Cuando mandás el link por WhatsApp o redes, aparece con foto y título.</li>
+              <li><strong>Ficha de Google Maps.</strong> Te ayudo a crearla o a completarla, y la conecto con tu web.</li>
+            </ul>
+          </div>
+
+          <div class="capa" data-aparecer>
+            <p class="capa__numero" aria-hidden="true">03</p>
+            <h3>Que te escriban</h3>
+            <ul role="list">
+              <li><strong>Carga rápida.</strong> Imágenes optimizadas, y la mido con PageSpeed de Google antes de entregarla.</li>
+              <li><strong>Pensada primero para el celular</strong>, que es desde donde entra la mayoría.</li>
+              <li><strong>Botón de WhatsApp y formulario</strong> que llega directo a tu mail.</li>
+              <li><strong>Mail con tu dominio</strong> (hola@tunegocio.com), configurado para que no caiga en spam.</li>
+            </ul>
+          </div>
+
+          <div class="capa" data-aparecer>
+            <p class="capa__numero" aria-hidden="true">04</p>
+            <h3>Que sepas qué pasa</h3>
+            <ul role="list">
+              <li><strong>Google Analytics.</strong> Cuánta gente entra, de dónde llega y qué mira.</li>
+              <li><strong>Clics que importan.</strong> Cuento cuántas personas tocan WhatsApp o mandan el formulario.</li>
+              <li><strong>Píxel de Meta</strong>, si hacés o vas a hacer publicidad en Instagram.</li>
+              <li><strong>Guía para usar tu web</strong> y una llamada donde te muestro todo.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    -->
 
     <!-- WordPress o código a medida -->
     <section class="seccion tema-claro formas" id="formas" aria-labelledby="formas-titulo">
@@ -321,7 +381,7 @@
           <div class="mantenimiento__texto">
             <h2 id="mantenimiento-titulo">Mantenimiento mensual</h2>
             <p>Solo para webs que hice yo.</p>
-            <p class="servicio__precio">$80.000 <span>por mes</span></p>
+            <p class="servicio__precio">$60.000 <span>por mes</span></p>
             <a class="boton" href="https://wa.me/5491124672964?text=Hola%20Mica%2C%20quiero%20consultar%20por%20el%20mantenimiento%20mensual" target="_blank" rel="noopener">Consultar<span class="visualmente-oculto"> por el mantenimiento (se abre WhatsApp)</span></a>
           </div>
           <div>
