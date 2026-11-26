@@ -1484,3 +1484,16 @@ a {
   rotate: -8deg;
   filter: drop-shadow(0 2px 1.5px color-mix(in srgb, var(--cafe) 30%, transparent));
 }
+
+/* Línea de privacidad debajo del formulario */
+.formulario__privacidad {
+  grid-column: 1 / -1;
+  font-size: 0.8125rem;
+  color: var(--texto-2);
+}
+
+.formulario__privacidad a,
+.pie a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

@@ -1302,3 +1302,84 @@
   color: var(--texto);
   font-weight: 500;
 }
+
+/* ---------- Política de privacidad ---------- */
+
+.pagina-privacidad main {
+  padding-block: clamp(7rem, 5rem + 6vw, 10rem) clamp(4rem, 3rem + 4vw, 7rem);
+}
+
+.legal {
+  max-width: 44rem;
+}
+
+.legal__cabeza {
+  margin-bottom: var(--esp-5);
+}
+
+.pagina-privacidad .legal h1 {
+  font-size: clamp(2.5rem, 1.6rem + 4vw, 4.5rem);
+  line-height: 1;
+}
+
+.legal__bajada {
+  margin-top: var(--esp-3);
+  font-size: var(--texto-l);
+  line-height: 1.4;
+}
+
+.legal__fecha {
+  margin-top: var(--esp-3);
+  font-size: var(--texto-s);
+  color: var(--texto-2);
+}
+
+.legal section {
+  padding-block: var(--esp-4);
+  border-top: 1px solid var(--borde);
+}
+
+.pagina-privacidad .legal h2 {
+  font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  line-height: 1.1;
+  margin-bottom: var(--esp-3);
+}
+
+.legal h3 {
+  margin-top: var(--esp-4);
+  margin-bottom: var(--esp-2);
+  font-size: var(--texto-m);
+  font-weight: 500;
+}
+
+.legal p,
+.legal li {
+  line-height: 1.6;
+  max-width: 62ch;
+}
+
+.legal p + p {
+  margin-top: var(--esp-3);
+}
+
+.legal ul {
+  display: grid;
+  gap: var(--esp-2);
+  padding-left: 1.2em;
+}
+
+.legal a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Línea de privacidad debajo de los formularios */
+.formulario__privacidad {
+  font-size: 0.8125rem;
+  color: var(--texto-2);
+}
+
+.formulario__privacidad a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
